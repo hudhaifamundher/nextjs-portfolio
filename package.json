@@ -6,13 +6,16 @@
   "license": "See license in https://www.creative-tim.com/license",
   "homepage": "https://github.com/themewagon/Next.js-Tailwind-CSS-Portfolio-Template",
   "scripts": {
-  "dev": "next dev",
-  "build": "next build",
-  "start": "next start"
-},
+    "dev": "next dev",
+    "build": "next build && next export",
+    "start": "next start",
+    "export": "next export"
+
+  },
   "dependencies": {
     "@heroicons/react": "2.0.18",
     "@material-tailwind/react": "2.1.0",
+    "@next/swc-win32-x64-msvc": "^16.1.0",
     "next": "13.4.0",
     "react": "18",
     "react-dom": "18"
@@ -28,5 +31,12 @@
     "postcss": "8",
     "tailwindcss": "3",
     "typescript": "5"
+  },
+  "name": "netlify-express-api",
+  "version": "1.0.0",
+  "license": "ISC",
+  "dependencies": {
+    "express": "5.2.1",
+    "serverless-http": "4.0.0"
   }
 }
